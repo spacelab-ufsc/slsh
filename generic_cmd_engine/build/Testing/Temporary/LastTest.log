@@ -1,0 +1,18 @@
+Start testing: Jul 21 09:23 IST
+----------------------------------------------------------
+1/1 Testing: cmd_engine_dispatch
+1/1 Test: cmd_engine_dispatch
+Command: "/home/aditya-jindal007/Projects/SpaceLab-UFSC/generic_cmd_engine/build/test_cmd_engine"
+Directory: /home/aditya-jindal007/Projects/SpaceLab-UFSC/generic_cmd_engine/build
+"cmd_engine_dispatch" start time: Jul 21 09:23 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"cmd_engine_dispatch" end time: Jul 21 09:23 IST
+"cmd_engine_dispatch" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 21 09:23 IST

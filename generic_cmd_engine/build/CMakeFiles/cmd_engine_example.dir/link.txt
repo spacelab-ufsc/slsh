@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/cmd_engine_example.dir/platform/linux/src/example_main.c.o -o cmd_engine_example  libcmd_engine_core.a 

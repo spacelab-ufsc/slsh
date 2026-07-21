@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcmd_engine_core.a CMakeFiles/cmd_engine_core.dir/core/src/cmd_engine.c.o
+/usr/bin/ranlib libcmd_engine_core.a

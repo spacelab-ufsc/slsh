@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/test_cmd_engine.dir/tests/test_cmd_engine.c.o -o test_cmd_engine  libcmd_engine_core.a 
